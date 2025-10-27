@@ -1,0 +1,730 @@
+/* Importar fuentes */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap');
+
+/* Variables de Color (Para un mantenimiento fácil y estética coherente) */
+:root {
+    --pink-primary: #D81B60; /* Rosado Oscuro / Vibrante (Acento principal) */
+    --pink-secondary: #FF80AB; /* Rosado Medio / Botones secundarios */
+    --pink-light: #FCE4EC; /* Rosado Pastel (Fondo secundario) */
+    --yellow-accent: #FFEB3B; /* Amarillo (Toque de Resalte) */
+    --white: #FFFFFF;
+    --text-dark: #333333;
+    --text-light: #616161;
+}
+
+/* Reset y Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.7;
+    background-color: var(--pink-light); /* Fondo Rosado Claro para un look suave */
+    color: var(--text-dark);
+}
+
+/* ==================================== */
+/* 1. Header y Navegación (Elegante y Fijo) */
+/* ==================================== */
+header {
+    background-color: var(--white);
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2em;
+    font-weight: 700;
+    color: var(--pink-primary);
+    position: relative;
+    cursor: pointer;
+}
+
+.logo-underline {
+    width: 40%;
+    height: 3px;
+    background-color: var(--yellow-accent);
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    transition: width 0.3s ease;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 35px;
+}
+
+nav ul li a {
+    color: var(--text-dark);
+    text-decoration: none;
+    font-weight: 400;
+    padding-bottom: 5px;
+    position: relative;
+    transition: color 0.3s;
+}
+
+nav ul li a::after { /* Efecto de subrayado innovador */
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background-color: var(--pink-secondary);
+    transition: width 0.3s ease, left 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: var(--pink-primary);
+}
+
+nav ul li a:hover::after {
+    width: 100%;
+    left: 0;
+}
+
+/* ==================================== */
+/* 2. Sección Principal (Hero) - Innovador */
+/* ==================================== */
+.hero {
+    background-image: linear-gradient(rgba(255, 255, 255, 0.4), rgba(252, 228, 236, 0.7)), url('hero-belleza-rosa.jpg'); /* Placeholder de imagen rosa */
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--text-dark);
+    position: relative;
+}
+
+.hero-content {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 60px;
+    border-radius: 15px;
+    max-width: 800px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    animation: fadeIn 1s ease-out;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 4em;
+    margin-bottom: 10px;
+    color: var(--pink-primary);
+}
+
+.eslogan {
+    font-size: 1.3em;
+    margin-bottom: 30px;
+    font-weight: 300;
+    color: var(--text-light);
+}
+
+/* Botones (Innovación) */
+.btn {
+    display: inline-block;
+    padding: 14px 35px;
+    text-decoration: none;
+    border-radius: 50px; 
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    border: none;
+    cursor: pointer;
+}
+
+.primary-btn {
+    background-color: var(--pink-primary);
+    color: var(--white);
+    box-shadow: 0 4px 15px rgba(216, 27, 96, 0.4);
+}
+
+.primary-btn:hover {
+    background-color: #A31548; /* Pink más oscuro */
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(216, 27, 96, 0.6);
+}
+
+.secondary-btn {
+    background-color: var(--yellow-accent);
+    color: var(--text-dark);
+    box-shadow: 0 4px 15px rgba(255, 235, 59, 0.4);
+}
+
+.secondary-btn:hover {
+    background-color: #FFC107;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(255, 235, 59, 0.6);
+}
+
+/* ==================================== */
+/* 3. Secciones de Contenido (Estética de Cuadrícula) */
+/* ==================================== */
+.content-section {
+    padding: 100px 40px;
+    text-align: center;
+    max-width: 1400px;
+    margin: 0 auto;
+    background-color: var(--white);
+}
+
+.secondary-bg {
+    background-color: var(--pink-light); /* Fondo suave para destacar */
+}
+
+.content-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5em;
+    margin-bottom: 10px;
+    color: var(--pink-primary);
+}
+
+.section-intro {
+    font-size: 1.1em;
+    color: var(--text-light);
+    margin-bottom: 60px;
+    font-weight: 300;
+}
+
+/* Tarjetas (Grid Dinámico) */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.card {
+    background-color: var(--white);
+    border-radius: 15px;
+    padding: 0;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    overflow: hidden;
+    border: 1px solid var(--pink-light);
+}
+
+.card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 15px 35px rgba(216, 27, 96, 0.2);
+}
+
+.card-image-placeholder {
+    height: 200px;
+    background-color: var(--pink-light);
+    background-image: url('_.jpeg'); /* Imagen genérica rosa */
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.9);
+    transition: filter 0.3s;
+}
+
+.card:hover .card-image-placeholder {
+    filter: brightness(1.1);
+}
+
+.card-imageplaceholder {
+    height: 200px;
+    background-color: var(--pink-light);
+    background-image: url('COMO HACER RECETA CREMA NATURAL CUERPO PIEL SECA.jpeg'); /* Imagen genérica rosa */
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.9);
+    transition: filter 0.3s;
+}
+
+.card:hover .card-imageplaceholder {
+    filter: brightness(1.1);
+}
+
+.cardimage-placeholder {
+    height: 200px;
+    background-color: var(--pink-light);
+    background-image: url('_ (1).jpeg'); /* Imagen genérica rosa */
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.9);
+    transition: filter 0.3s;
+}
+
+.card:hover .cardimage-placeholder {
+    filter: brightness(1.1);
+}
+
+.post-image-place-holder {
+    height: 200px;
+    background-color: var(--pink-light);
+    background-image: url('_ (1) copia.jpeg'); /* Imagen genérica rosa */
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.9);
+    transition: filter 0.3s;
+}
+
+.card:hover .post-image-place-holder  {
+    filter: brightness(1.1);
+}
+
+.postimage-placeholder {
+    height: 200px;
+    background-color: var(--pink-light);
+    background-image: url('🌹¿Y si hoy haces una pausa solo para ti_ Desliza para inspirarte a crear tu momento perfecto_ 💬Cuéntanos _ ¿cómo sería tu noche ideal de auto cuidado 🥰.jpeg'); /* Imagen genérica rosa */
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.9);
+    transition: filter 0.3s;
+}
+
+.card:hover .postimage-placeholder  {
+    filter: brightness(1.1);
+}
+
+.post-imageplaceholder {
+    height: 200px;
+    background-color: var(--pink-light);
+    background-image: url('_ (2).jpeg'); /* Imagen genérica rosa */
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.9);
+    transition: filter 0.3s;
+}
+
+.card:hover .post-imageplaceholder  {
+    filter: brightness(1.1);
+}
+
+
+.spf-image-placeholder {
+    height: 200px;
+    background-color: var(--pink-light);
+    background-image: url('ajsa.jpeg'); /* Imagen genérica rosa */
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.9);
+    transition: filter 0.3s;
+}
+
+.card:hover .spf-image-placeholder {
+    filter: brightness(1.1);
+}
+
+
+
+
+
+
+
+.card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6em;
+    color: var(--pink-primary);
+    margin: 20px 10px 5px;
+}
+
+.card p {
+    color: var(--text-light);
+    padding: 0 20px 25px;
+    font-size: 0.95em;
+}
+
+/* Contenido Detallado (Elegante) */
+.detailed-content {
+    background-color: var(--white);
+    padding: 50px 60px;
+    border-radius: 15px;
+    margin-top: 60px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    border: 3px solid var(--pink-secondary);
+    animation: slideInDown 0.6s ease-out;
+}
+
+.detailed-content h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5em;
+    color: var(--pink-primary);
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.detail-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.detail-grid p, .detail-grid ul, .detail-grid ol {
+    font-size: 1.1em;
+    margin-bottom: 20px;
+    color: var(--text-dark);
+}
+
+.detail-image-placeholder {
+    height: 300px;
+    background-color: var(--pink-light);
+    border-radius: 10px;
+    background-image: url('_ (3).jpeg'); /* Imagen genérica rosa */
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.detail-imageplaceholder {
+    height: 300px;
+    background-color: var(--pink-light);
+    border-radius: 10px;
+    background-image: url('_ (4).jpeg'); /* Imagen genérica rosa */
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.detailimage-placeholder {
+    height: 300px;
+    background-color: var(--pink-light);
+    border-radius: 10px;
+    background-image: url('_ (5).jpeg'); /* Imagen genérica rosa */
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+
+.ingredient-list li {
+    background: url('pink-dot.svg') no-repeat left center; /* SVG o ícono de punto rosa */
+    padding-left: 20px;
+    list-style: none;
+    margin-bottom: 12px;
+}
+
+.mask-recipe {
+    background-color: var(--pink-light);
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    border-left: 5px solid var(--pink-secondary);
+}
+
+.mask-recipe h4 {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--pink-primary);
+    font-weight: 600;
+    font-size: 1.2em;
+    margin-bottom: 5px;
+}
+
+.hidden {
+    display: none;
+}
+
+/* ==================================== */
+/* 4. Calculadora de Protector Solar (Flex Innovador) */
+/* ==================================== */
+.spf-container-flex {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    max-width: 900px;
+    margin: 50px auto;
+    text-align: left;
+}
+
+.spf-calculator-card {
+    background-color: var(--white);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    flex: 1;
+}
+
+.spf-calculator-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--pink-primary);
+    font-size: 2em;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.input-group {
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.input-group label {
+    display: block;
+    font-size: 1em;
+    margin-bottom: 10px;
+    color: var(--text-dark);
+}
+
+.input-group input[type="number"] {
+    max-width: 150px;
+    padding: 12px 15px;
+    border: 2px solid var(--pink-secondary);
+    border-radius: 8px;
+    font-size: 1.2em;
+    text-align: center;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.input-group input[type="number"]:focus {
+    border-color: var(--pink-primary);
+    box-shadow: 0 0 0 4px rgba(216, 27, 96, 0.1);
+}
+
+.spf-image-placeholder {
+    flex: 1;
+    height: 350px;
+    background-color: var(--pink-secondary);
+    border-radius: 15px;
+    background-image: url('ajsa.jpeg'); /* Imagen genérica rosa */
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Mensajes de Resultado */
+.result-message {
+    font-size: 1.2em;
+    font-weight: 600;
+    margin-top: 25px;
+    padding: 15px;
+    border-radius: 10px;
+    transition: all 0.5s;
+}
+
+.result-message.success {
+    background-color: #E8F5E9; /* Verde claro */
+    color: #388E3C;
+    border-left: 5px solid #388E3C;
+}
+
+.result-message.warning {
+    background-color: #FFFDE7; /* Amarillo muy claro */
+    color: #F9A825;
+    border-left: 5px solid #F9A825;
+}
+
+.result-message.error {
+    background-color: #FFEBEE; /* Rojo muy claro */
+    color: #C62828;
+    border-left: 5px solid #C62828;
+}
+
+/* ==================================== */
+/* 5. Blog Grid (Moderno) */
+/* ==================================== */
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.blog-post {
+    background-color: var(--white);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+    text-align: left;
+}
+
+.blog-post:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.post-image-placeholder {
+    height: 220px;
+    background-color: var(--pink-light);
+    background-image: url('blog-placeholder.jpg'); /* Imagen genérica rosa */
+    background-size: cover;
+    background-position: center;
+}
+
+.blog-post h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5em;
+    color: var(--pink-primary);
+    margin: 20px 20px 10px;
+}
+
+.blog-post p {
+    color: var(--text-light);
+    padding: 0 20px 25px;
+}
+
+/* ==================================== */
+/* 6. Footer (Elegante con Grid) */
+/* ==================================== */
+footer {
+    background-color: var(--text-dark); 
+    color: var(--white);
+    padding: 50px 60px 20px;
+    font-size: 0.9em;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 30px;
+}
+
+.footer-col h4 {
+    color: var(--pink-secondary);
+    font-size: 1.2em;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    transition: color 0.3s;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.footer-col ul li a:hover {
+    color: var(--yellow-accent);
+}
+
+.logo-col .logo {
+    color: var(--pink-secondary);
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.logo-col p {
+    color: rgba(255, 255, 255, 0.6);
+    line-height: 1.6;
+}
+
+.social-links a {
+    color: var(--yellow-accent);
+    font-size: 1.5em;
+    margin-right: 15px;
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: var(--pink-light);
+}
+
+.copyright {
+    text-align: center;
+    color: rgba(255, 255, 255, 0.4);
+    margin-top: 20px;
+}
+
+/* ==================================== */
+/* 7. Adaptabilidad (Responsiveness) */
+/* ==================================== */
+@media (max-width: 992px) {
+    header {
+        padding: 15px 30px;
+    }
+    .hero h1 {
+        font-size: 3em;
+    }
+    .content-section {
+        padding: 70px 20px;
+    }
+    .content-section h2 {
+        font-size: 2.5em;
+    }
+    .detail-grid {
+        grid-template-columns: 1fr;
+    }
+    .spf-container-flex {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .spf-image-placeholder {
+        width: 100%;
+        height: 250px;
+    }
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    .logo-col {
+        grid-column: span 2;
+        text-align: center;
+    }
+    .social-links {
+        text-align: left;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+    }
+    .logo {
+        margin-bottom: 15px;
+    }
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    nav ul li {
+        margin: 5px 15px;
+    }
+    .hero-content {
+        padding: 40px;
+    }
+    .hero h1 {
+        font-size: 2.5em;
+    }
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .logo-col {
+        grid-column: span 1;
+    }
+    .social-links {
+        text-align: center;
+    }
+}
+
+/* Keyframe Animations (para innovación visual) */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideInDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}

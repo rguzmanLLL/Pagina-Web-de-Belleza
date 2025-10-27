@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rouzska - Tu Esencia, Tu Belleza</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <span>Rouzska</span>
+            <div class="logo-underline"></div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#skincare">Ritual</a></li>
+                <li><a href="#protector-solar">SPF Check</a></li>
+                <li><a href="#sostenibilidad">Consciente</a></li>
+                <li><a href="#blog">Blog</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Rouzska: Donde la Belleza Florece</h1>
+            <p class="eslogan">Descubre la esencia de tu bienestar. Tu ritual, tu luz.</p>
+            <a href="#skincare" class="btn primary-btn">Comienza tu Ritual</a>
+        </div>
+    </main>
+
+    <section id="skincare" class="content-section">
+        <h2>💖 Tu Ritual Personalizado</h2>
+        <p class="section-intro">El cuidado de la piel es una forma de amor propio. Elige tu camino hacia una piel radiante.</p>
+        
+        <div class="card-container">
+            <div class="card" onclick="showContent('rutina-simple')">
+                <div class="card-image-placeholder"></div>
+                <h3>Rutina Simple</h3>
+                <p>Descubre los 3 pasos que transformarán tu base.</p>
+            </div>
+            <div class="card" onclick="showContent('ingredientes-clave')">
+                <div class="card-imageplaceholder"></div>
+                <h3>Ingredientes Clave</h3>
+                <p>La ciencia detrás del brillo. Decodifica tu cosmética.</p>
+            </div>
+            <div class="card" onclick="showContent('mascarillas-naturales')">
+                <div class="cardimage-placeholder"></div>
+                <h3>Mascarillas Naturales</h3>
+                <p>El poder de la tierra. Recetas frescas y poderosas.</p>
+            </div>
+        </div>
+
+        <div id="rutina-simple" class="detailed-content hidden">
+            <h3>Rutina Simple: Tu Primer Paso hacia una Piel Radiante</h3>
+            <div class="detail-grid">
+                <div>
+                    <ol>
+                        <li>𝐋𝐢𝐦𝐩𝐢𝐞𝐳𝐚 𝐒𝐮𝐚𝐯𝐞: El lienzo limpio. Elimina impurezas sin agredir.</li>
+                        <li>𝐓𝐫𝐚𝐭𝐚𝐦𝐢𝐞𝐧𝐭𝐨 𝐅𝐨𝐜𝐚𝐥𝐢𝐳𝐚𝐝𝐨: Sueros y esencias que nutren profundamente.</li>
+                        <li>𝐏𝐫𝐨𝐭𝐞𝐜𝐜𝐢𝐨́𝐧 (𝐒𝐏𝐅): Tu escudo diario contra el envejecimiento.</li>
+                    </ol>
+                    <button class="btn secondary-btn" onclick="hideAllDetailedContent()">← Volver a Ritual</button>
+                </div>
+                <div class="detail-image-placeholder"></div>
+            </div>
+        </div>
+
+        <div id="ingredientes-clave" class="detailed-content hidden">
+            <h3>Ingredientes Clave: Los Héroes de tu Piel</h3>
+            <div class="detail-grid">
+                <div>
+                    <ul class="ingredient-list">
+                        <li>𝐀́𝐜𝐢𝐝𝐨 𝐇𝐢𝐚𝐥𝐮𝐫𝐨́𝐧𝐢𝐜𝐨: Hidratación profunda y efecto 'relleno'.</li>
+                        <li>𝐕𝐢𝐭𝐚𝐦𝐢𝐧𝐚 𝐂:  Iluminación y protección antioxidante superior.</li>
+                        <li>𝐑𝐞𝐭𝐢𝐧𝐨𝐥 (𝐕𝐢𝐭𝐚𝐦𝐢𝐧𝐚 𝐀): Renovación celular y suavizado de líneas.</li>
+                        <li>𝐍𝐢𝐚𝐜𝐢𝐧𝐚𝐦𝐢𝐝𝐚 (𝐕𝐢𝐭𝐚𝐦𝐢𝐧𝐚 𝐁𝟑): Equilibrio de sebo y minimización de poros.</li>
+                    </ul>
+                    <button class="btn secondary-btn" onclick="hideAllDetailedContent()">← Volver a Ritual</button>
+                </div>
+                <div class="detail-imageplaceholder"></div>
+            </div>
+        </div>
+
+        <div id="mascarillas-naturales" class="detailed-content hidden">
+            <h3>Mascarillas Naturales: El Spa en Casa</h3>
+            <div class="detail-grid">
+                <div>
+                    <div class="mask-recipe">
+                        <h4>𝐌𝐚𝐬𝐜𝐚𝐫𝐢𝐥𝐥𝐚 𝐈𝐥𝐮𝐦𝐢𝐧𝐚𝐝𝐨𝐫𝐚 (𝐂𝐮́𝐫𝐜𝐮𝐦𝐚 𝐲 𝐘𝐨𝐠𝐮𝐫𝐭)</h4>
+                        <p>Despídete de la opacidad. Antinflamatoria y exfoliante.</p>
+                    </div>
+                    <div class="mask-recipe">
+                        <h4>𝐌𝐚𝐬𝐜𝐚𝐫𝐢𝐥𝐥𝐚 𝐂𝐚𝐥𝐦𝐚𝐧𝐭𝐞 (𝐀𝐯𝐞𝐧𝐚 𝐲 𝐀𝐥𝐨𝐞)</h4>
+                        <p>Perfecta para pieles sensibles. Calma el enrojecimiento al instante.</p>
+                    </div>
+                    <button class="btn secondary-btn" onclick="hideAllDetailedContent()">← Volver a Ritual</button>
+                </div>
+                <div class="detailimage-placeholder"></div>
+            </div>
+        </div>
+    </section>
+    <section id="protector-solar" class="content-section secondary-bg">
+        <h2>☀️ SPF Check: La Regla del Sol</h2>
+        <p class="section-intro">La protección solar es innegociable. Usa esta herramienta para asegurar una aplicación efectiva.</p>
+        
+        <div class="spf-container-flex">
+            <div class="spf-calculator-card">
+                <h3>Calculadora de Dosis Perfecta</h3>
+                <p>Ingresa la cantidad que aplicas en rostro y cuello. Recomendamos 𝟐.𝟎 𝐠𝐫𝐚𝐦𝐨𝐬.</p>
+                <div class="input-group">
+                    <label for="spf-amount">Tu cantidad actual (en gramos):</label>
+                    <input type="number" id="spf-amount" min="0.1" step="0.1" value="0.5">
+                </div>
+                <button class="btn primary-btn" onclick="calculateSPF()">Verificar Dosis</button>
+                <p id="spf-result" class="result-message"></p>
+                <p class="small-text">Referencia: La "Regla de los Dos Dedos" equivale a 2.0g.</p>
+            </div>
+            <div class="spf-image-placeholder"></div>
+        </div>
+    </section>
+
+    <section id="sostenibilidad" class="content-section">
+        <h2>🌱 Belleza Consciente y Ética</h2>
+        <p class="section-intro">La belleza que cuida. Explora marcas Cruelty-Free y envases que respetan el planeta.</p>
+        <a href="#" class="btn primary-btn">Nuestro Manifiesto Ético</a>
+        <div class="section-image-placeholder large"></div>
+    </section>
+
+    <section id="blog" class="content-section secondary-bg">
+        <h2>📰 Inspírate con Rouzska</h2>
+        <p class="section-intro">Artículos de profundidad sobre ingredientes, bienestar y estilo de vida.</p>
+        <div class="blog-grid">
+            <article class="blog-post">
+                <div class="post-image-place-holder"></div>
+                <h4>5 Aceites que Rejuvenecen tu Piel</h4>
+                <p>Conoce los lípidos esenciales para una barrera cutánea fuerte.</p>
+            </article>
+            <article class="blog-post">
+                <div class="postimage-placeholder"></div>
+                <h4>La Rutina de Noche que Necesitas a los 30</h4>
+                <p>Guía paso a paso para maximizar la reparación nocturna.</p>
+            </article>
+            <article class="blog-post">
+                <div class="post-imageplaceholder"></div>
+                <h4>Maquillaje Sostenible: ¿Es posible?</h4>
+                <p>Descubre las mejores opciones de cosmética con propósito.</p>
+            </article>
+        </div>
+    </section>
+
+
+    <footer id="contacto">
+        <div class="footer-grid">
+            <div class="footer-col logo-col">
+                <span class="logo">Rouzska</span>
+                <p>Tu luz interior, reflejada en tu piel.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Explora</h4>
+                <ul>
+                    <li><a href="#skincare">Rituales</a></li>
+                    <li><a href="#protector-solar">Protección</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Síguenos</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a> 
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2025 Rouzska. Belleza Consciente. Hecho con ❤️.</p>
+    </footer>
+
+    <script>
+        // Función de mostrar/ocultar secciones detalladas
+        function showContent(id) {
+            document.querySelectorAll('.detailed-content').forEach(section => {
+                section.classList.add('hidden');
+                section.style.maxHeight = null;
+            });
+            const content = document.getElementById(id);
+            content.classList.remove('hidden');
+            // Desplazamiento suave hacia la sección mostrada
+            content.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            
+        }
+
+        function hideAllDetailedContent() {
+            document.querySelectorAll('.detailed-content').forEach(section => {
+                section.classList.add('hidden');
+            });
+            // Desplazamiento suave hacia la sección de tarjetas
+            document.getElementById('skincare').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        // Función de la calculadora SPF
+        function calculateSPF() {
+            const amountInput = document.getElementById('spf-amount');
+            const resultDisplay = document.getElementById('spf-result');
+            const recommendedAmount = 2.0; 
+            const tolerance = 0.2; // Tolerancia de +/- 0.2g
+
+            let amount = parseFloat(amountInput.value);
+
+            if (isNaN(amount) || amount <= 0) {
+                resultDisplay.textContent = '❌ ¡Error! Introduce una cantidad válida en gramos.';
+                resultDisplay.className = 'result-message error';
+                return;
+            }
+
+            if (amount >= recommendedAmount - tolerance && amount <= recommendedAmount + tolerance) {
+                resultDisplay.textContent = `✅ ¡Perfecto! Estás aplicando ${amount.toFixed(1)}g. Dosis Óptima.`;
+                resultDisplay.className = 'result-message success';
+            } else if (amount < recommendedAmount - tolerance) {
+                resultDisplay.textContent = `⚠️ ¡Alerta! Solo aplicas ${amount.toFixed(1)}g. Necesitas acercarte a ${recommendedAmount.toFixed(1)}g.`;
+                resultDisplay.className = 'result-message warning';
+            } else {
+                resultDisplay.textContent = `✨ ¡Muy Bien! Aplicas ${amount.toFixed(1)}g. Estás súper protegida.`;
+                resultDisplay.className = 'result-message success';
+            }
+        }
+    </script>
+
+</body>
+</html>
